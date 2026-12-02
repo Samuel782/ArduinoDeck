@@ -1,0 +1,26 @@
+[package]
+name = "arduinodeck"
+version = "0.1.0"
+edition = "2021"
+description = "Programma di configurazione per lo stream deck ArduinoDeck"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serialport = "4"
+enigo = "0.6"
+open = "5"
+midir = "0.11"
+rosc = "0.11"
+obws = { version = "0.15", features = ["events"] }
+tokio = { version = "1", features = ["sync", "time", "macros"] }
+futures-util = "0.3"
+
+[profile.release]
+lto = true
+opt-level = "s"
+strip = true

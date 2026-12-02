@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permessi della finestra di configurazione",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

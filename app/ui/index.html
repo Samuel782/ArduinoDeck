@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArduinoDeck</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>ArduinoDeck</span>
+    </div>
+    <nav class="profiles" id="profiles" aria-label="Profili"></nav>
+    <div class="top-right">
+      <span class="save-state" id="save-state"></span>
+      <span class="status" id="obs-status" hidden><span class="dot"></span><span class="text">OBS</span></span>
+      <span class="status" id="status"><span class="dot"></span><span class="text">Avvio…</span></span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="deck-area">
+      <div class="deck" id="deck">
+        <div class="leds" id="leds"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+      <label class="check small">
+        <input type="checkbox" id="select-on-press" checked>
+        Seleziona il tasto premendolo sul pad
+      </label>
+    </section>
+
+    <aside class="panel">
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="key">Tasto</button>
+        <button role="tab" data-tab="profile">Profilo</button>
+        <button role="tab" data-tab="settings">Impostazioni</button>
+      </div>
+      <div class="panel-body" id="panel"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
